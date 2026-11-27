@@ -162,7 +162,7 @@ appears the first time a plugin starts the MCP server, so either let the agent r
 once first, or install the shell yourself before configuring it.
 
 The setup configures the following items — see the
-[MCP server documentation](https://github.com/mariadb-corporation/mariadb-shell-plugins/blob/main/mcp_plugin/README.md#configuration-mcpsetup)
+[MCP server documentation](https://ithub.com/mariadb-corporation/mariadb-shell-plugins/blob/main/mcp_plugin/README.md#configuration-mcpsetup)
 for the full reference:
 
 - **Connections**: the database connection URIs the LLM will be allowed to

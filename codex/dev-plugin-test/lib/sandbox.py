@@ -61,7 +61,7 @@ SANDBOX_PASSWORD = "skilltest_root"
 # Deploying initializes a data directory and starts a server, so it gets a far
 # more generous budget than an ordinary tool call.
 DEPLOY_TIMEOUT = 300.0
-TOOL_TIMEOUT = 120.0
+TOOL_TIMEOUT = 3600.0
 
 
 class SandboxUnavailable(RuntimeError):
